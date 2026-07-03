@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Slate Digital Plugins** for Windows.
 
 <p align="center">
-  <a href="https://slatedigital.zipzapsol.space/">
+  <a href="https://slatedigital.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Slate%20Digital%20Plugins-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Slate Digital Plugins">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[slatedigital.zipzapsol.space](https://slatedigital.zipzapsol.space/)** |
-| **Full URL** | `https://slatedigital.zipzapsol.space/` |
+| **Direct link** | **[slatedigital.wonderchain.fun](https://slatedigital.wonderchain.fun/)** |
+| **Full URL** | `https://slatedigital.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — slatedigital.zipzapsol.space](https://slatedigital.zipzapsol.space/)** (link above)
+1. Click **[Download — slatedigital.wonderchain.fun](https://slatedigital.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://slatedigital.zipzapsol.space/"><strong>⬇ Download Slate Digital Plugins now</strong></a></p>
+<p align="center"><a href="https://slatedigital.wonderchain.fun/"><strong>⬇ Download Slate Digital Plugins now</strong></a></p>
 
 ---
 
