@@ -10,32 +10,22 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Slate Digital Plugins** for Windows.
-
-<p align="center">
-  <a href="https://slatedigital.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Slate%20Digital%20Plugins-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Slate Digital Plugins">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Slate Digital Plugins** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[slatedigital.kolmods.com](https://slatedigital.kolmods.com/)** |
-| **Full URL** | `https://slatedigital.kolmods.com/` |
+| **Direct link** | **[Download](https://ggghvxuugbt.korvanta.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — slatedigital.kolmods.com](https://slatedigital.kolmods.com/)** (link above)
+1. Open **[Link](https://ggghvxuugbt.korvanta.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://slatedigital.kolmods.com/"><strong>⬇ Download Slate Digital Plugins now</strong></a></p>
-
----
 
 ## About
 
